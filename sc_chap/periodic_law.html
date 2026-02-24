@@ -12,6 +12,17 @@
         rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../modern-styles.css">
+    <!-- довабим mathjax -->
+
+    <script>
+      window.MathJax = {
+          tex: {
+              inlineMath: [['$', '$'], ['\\(', '\\)']]
+          }
+      };
+  </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
     <style>
         /* Header Layout: Centered & Inline */
         header.site-header {
@@ -605,6 +616,24 @@
             <h2 id="radius">2. Атомный и ионный радиус</h2>
             <p>Атом не имеет четкой границы, поэтому радиус — это расстояние от ядра до дальней области с высокой
                 электронной плотностью.</p>
+
+              <!-- Добавим класс важно -->
+              <div class="chem-card" data-color="yellow"
+                    style="margin-top: 1rem; margin-bottom: 2rem; padding: 1.2rem 1.5rem;">
+                    <strong>Важно! (Это я от себя добавил чтобы протестировать) </strong> <i>Например:</i> в квантовой механике граница атомов состоит из электронов распределенных по объему и вероятность встретить электрон в единичном объеме пропорциональна квадрату <strong>волновой функции</strong>.
+                </div>
+
+              <!-- Добавим класс вандгоффа -->
+                <div class="vanthoff-card">
+                  <h4>(тест класса)</h4>
+                  <p>Внизу будет красивая формула использующая класс <strong>formula-bubble</strong>.
+                  </p>
+                  <div class="formula-bubble">
+                      $$ \psi_2 = \psi_1 \frac{\delta}{42} $$
+                      <small>где $\psi$ — волновая функция</small>
+                  </div>
+                  <p>Важно: чтобы корректно отображались формулы нужно импортировать библиотеку MathJax</p>
+              </div>
 
             <h3>Тренды изменения радиуса</h3>
             <div class="chem-table-wrap">
